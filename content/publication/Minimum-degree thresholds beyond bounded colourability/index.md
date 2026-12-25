@@ -8,8 +8,8 @@ doi: ""
 
 publication_types: ["article"]
 
-publication: "**Survey paper**, accepted for publication in the *Proceedings of the International Consortium of Chinese Mathematicians (ICCM 2025)*"
-publication_short: "**Survey, ICCM 2025**"
+publication: "**Survey**, *Proceedings of the International Consortium of Chinese Mathematicians (**ICCM 2025**)*, accepted"
+publication_short: "**Survey**, *Proceedings of the International Consortium of Chinese Mathematicians (**ICCM 2025**)*, accepted"
 
 abstract: >-
   We survey recent developments on minimum-degree thresholds in extremal graph theory, with an emphasis on structural refinements of the chromatic-threshold problem. The chromatic threshold asks when a linear minimum-degree condition forces bounded chromatic number in an \(H\)-free graph; its complete classification shows a striking finite trichotomy.
